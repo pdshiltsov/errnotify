@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Pavel Shiltsov", email = "pd.shiltsov@gmail.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = []
 
 [build-system]
